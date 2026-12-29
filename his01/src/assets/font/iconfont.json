@@ -1,0 +1,23 @@
+{
+  "id": "2617940",
+  "name": "后台管理",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "925483",
+      "name": "密码",
+      "font_class": "mima",
+      "unicode": "e64c",
+      "unicode_decimal": 58956
+    },
+    {
+      "icon_id": "19104009",
+      "name": "首页-用户",
+      "font_class": "yonghu-fuben",
+      "unicode": "e629",
+      "unicode_decimal": 58921
+    }
+  ]
+}
